@@ -1,4 +1,4 @@
-@NewApi_HostAddress = http://localhost:5070
+@NewApi_HostAddress = http://localhost:5002
 
 GET {{NewApi_HostAddress}}/weatherforecast/
 Accept: application/json

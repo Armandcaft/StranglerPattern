@@ -13,12 +13,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="20beca96-1a15-4332-9b9f-1381cbecfd13" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Gateway/Properties/launchSettings.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Gateway/appsettings.Development.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Gateway/appsettings.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StranglerPattern.sln" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StranglerPatternTests/StranglerPatternTests.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.StranglerPattern/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.StranglerPattern/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +23,19 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Armandcaft"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Armandcaft/StranglerPattern.git",
+    "accountId": "0701dbe7-44b7-4552-b6aa-2fbb83855fae"
+  }
+}]]></component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 1
 }]]></component>
@@ -172,16 +180,39 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1756917304788</updated>
-      <workItem from="1756917306987" duration="1031000" />
+      <workItem from="1756917306987" duration="2080000" />
     </task>
+    <task id="LOCAL-00001" summary="Initial setup of Strangler Pattern with .NET and YARP&#10;&#10;- Implemented basic project structure with three components:&#10;  - **Legacy API**: Simulates legacy system functionality.&#10;  - **New API**: Modernized version replacing legacy functionality.&#10;  - **Gateway**: YARP reverse proxy to route traffic between Legacy and New APIs based on path.&#10;  &#10;- Configured routing logic for gradual migration using YARP.&#10;- Added README with setup instructions, purpose, testing strategy, and migration steps.&#10;- Included sample tests using xUnit to validate route functionality between APIs.&#10;  &#10;This setup demonstrates a smooth, low-risk migration from a legacy system to a new one using the Strangler Pattern.">
+      <option name="closed" value="true" />
+      <created>1756918698713</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1756918698713</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="Initial setup of Strangler Pattern with .NET and YARP&#10;&#10;- Implemented basic project structure with three components:&#10;  - **Legacy API**: Simulates legacy system functionality.&#10;  - **New API**: Modernized version replacing legacy functionality.&#10;  - **Gateway**: YARP reverse proxy to route traffic between Legacy and New APIs based on path.&#10;  &#10;- Configured routing logic for gradual migration using YARP.&#10;- Added README with setup instructions, purpose, testing strategy, and migration steps.&#10;- Included sample tests using xUnit to validate route functionality between APIs.&#10;  &#10;This setup demonstrates a smooth, low-risk migration from a legacy system to a new one using the Strangler Pattern." />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial setup of Strangler Pattern with .NET and YARP&#10;&#10;- Implemented basic project structure with three components:&#10;  - **Legacy API**: Simulates legacy system functionality.&#10;  - **New API**: Modernized version replacing legacy functionality.&#10;  - **Gateway**: YARP reverse proxy to route traffic between Legacy and New APIs based on path.&#10;  &#10;- Configured routing logic for gradual migration using YARP.&#10;- Added README with setup instructions, purpose, testing strategy, and migration steps.&#10;- Included sample tests using xUnit to validate route functionality between APIs.&#10;  &#10;This setup demonstrates a smooth, low-risk migration from a legacy system to a new one using the Strangler Pattern." />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

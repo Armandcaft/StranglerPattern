@@ -1,10 +1,12 @@
-﻿public class RouteTests
+﻿namespace StranglerPatternTests;
+
+public class RouteTests
 {
     private readonly HttpClient _client;
 
     public RouteTests()
     {
-        _client = new HttpClient { BaseAddress = new System.Uri("http://localhost:5000") };
+        _client = new HttpClient { BaseAddress = new Uri("http://localhost:5000") };
     }
 
     [Fact]
